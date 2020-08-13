@@ -12,7 +12,7 @@
      * 最後は"88888"
 
   * Command 
-     * set 5  // set times(minutes or sec)
+     * set 5  // set times(minutes)
      * start  // start timer (resume?)
      * stop   // stop timer
      * reset  // reset timer
