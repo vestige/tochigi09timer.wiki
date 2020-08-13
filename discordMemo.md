@@ -4,3 +4,16 @@
 
 * 使用方法
   * discordアプリのインストールが必要？、サーバーに参加にしてもらうことが前提
+
+
+* 仕様？
+  * 通知方法
+     * 30秒？60秒？おきに通知。”残り mm分ss秒”
+     * 最後は"88888"
+
+  * Command 
+     * set 5  // set times(minutes or sec)
+     * start  // start timer (resume?)
+     * stop   // stop timer
+     * reset  // reset timer
+
